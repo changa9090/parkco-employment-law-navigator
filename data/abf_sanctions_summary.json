@@ -1,8 +1,8 @@
 {
-  "as_at_iso": "2026-11-17T22:34:01Z",
+  "as_at_iso": "2026-11-22T22:00:58Z",
   "total_sanctions": 1850,
-  "active_sanctions_count": 123,
-  "prohibited_employers_count": 1,
+  "active_sanctions_count": 122,
+  "prohibited_employers_count": 3,
   "by_state": {
     "QLD": 501,
     "NSW": 449,
@@ -211,6 +211,26 @@
       "reason": "The person is subject to a migrant worker sanction",
       "imposed_date": "24-Sep-2025",
       "end_date": "24-Sep-2030"
+    },
+    {
+      "legal_name": "Ms Yi Jeong SHIN, aka Rebecca SHIN",
+      "trading_name": "N/A",
+      "abn": "N/A",
+      "state": "NSW",
+      "postcode": "",
+      "reason": "In 2024, the Federal Court of Australia found that Ms SHIN contravened a civil remedy provision of the Fair Work Act 2009 in relation to temporary visa holders, and imposed on her a pecuniary penalty of $1.6 m.",
+      "imposed_date": "19-Nov-2026",
+      "end_date": "19-Nov-2031"
+    },
+    {
+      "legal_name": "Mr Viet Quoc Mai",
+      "trading_name": "N/A",
+      "abn": "N/A",
+      "state": "SA",
+      "postcode": "",
+      "reason": "In 2025, the Federal Court of Australia found that Mr Viet Quoc Mai contravened a civil remedy provision of the Fair Work Act 2009 in relation to temporary visa holders and imposed on him to backpay workers and pay a pecuniary penalty of $265,000.",
+      "imposed_date": "19-Nov-2026",
+      "end_date": "19-Nov-2029"
     }
   ],
   "recent_sanctions": [
