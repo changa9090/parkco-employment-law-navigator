@@ -1,7 +1,7 @@
 {
-  "as_at_iso": "2026-11-22T22:00:58Z",
+  "as_at_iso": "2026-11-29T22:00:10Z",
   "total_sanctions": 1850,
-  "active_sanctions_count": 122,
+  "active_sanctions_count": 121,
   "prohibited_employers_count": 3,
   "by_state": {
     "QLD": 501,
@@ -218,7 +218,7 @@
       "abn": "N/A",
       "state": "NSW",
       "postcode": "",
-      "reason": "In 2024, the Federal Court of Australia found that Ms SHIN contravened a civil remedy provision of the Fair Work Act 2009 in relation to temporary visa holders, and imposed on her a pecuniary penalty of $1.6 m.",
+      "reason": "In 2024, the Federal Court of Australia found that Ms SHIN, the director of ‘Sushi Bay Group’, contravened a civil remedy provision of the Fair Work Act 2009 in relation to temporary visa holders, and imposed on her a pecuniary penalty of $1.6 m.",
       "imposed_date": "19-Nov-2026",
       "end_date": "19-Nov-2031"
     },
@@ -228,7 +228,7 @@
       "abn": "N/A",
       "state": "SA",
       "postcode": "",
-      "reason": "In 2025, the Federal Court of Australia found that Mr Viet Quoc Mai contravened a civil remedy provision of the Fair Work Act 2009 in relation to temporary visa holders and imposed on him to backpay workers and pay a pecuniary penalty of $265,000.",
+      "reason": "In 2025, the Federal Court of Australia found that Mr Mai, as the director of ‘Mr Viet Pty Ltd’, contravened a civil remedy provision of the Fair Work Act 2009 in relation to temporary visa holders and imposed on him a pecuniary penalty of $265,000.",
       "imposed_date": "19-Nov-2026",
       "end_date": "19-Nov-2029"
     }
